@@ -27,9 +27,6 @@
         <circle cx="770" cy="75" r="2"/><circle cx="795" cy="82" r="2"/><circle cx="815" cy="70" r="2"/>
         <circle cx="835" cy="88" r="2"/><circle cx="855" cy="76" r="2"/><circle cx="875" cy="90" r="2"/>
         <circle cx="895" cy="72" r="2"/><circle cx="915" cy="86" r="2"/><circle cx="935" cy="78" r="2"/>
-        <circle cx="785" cy="105" r="2"/><circle cx="805" cy="112" r="2"/><circle cx="825" cy="100" r="2"/>
-        <circle cx="845" cy="118" r="2"/><circle cx="865" cy="106" r="2"/><circle cx="885" cy="120" r="2"/>
-        <circle cx="905" cy="102" r="2"/><circle cx="925" cy="116" r="2"/><circle cx="945" cy="108" r="2"/>
       </g>
 
       <g stroke="#C1121F" stroke-width="1" opacity="0.25" fill="none">
@@ -51,9 +48,15 @@
       </g>
 
       <text x="40" y="230" font-size="86" font-weight="800" letter-spacing="1" fill="url(#wordmark)">SUDOSOC</text>
-      <text x="42" y="262" font-size="15" letter-spacing="4" fill="#9a9a9f">SECURE&#160;&#160;·&#160;&#160;DETECT&#160;&#160;·&#160;&#160;RESPOND</text>
+      <text x="42" y="262" font-size="15" letter-spacing="4" fill="#9a9a9f">EXPLORE&#160;&#160;·&#160;&#160;SECURE&#160;&#160;·&#160;&#160;INNOVATE</text>
 
       <rect x="40" y="285" width="130" height="3" fill="#C1121F"/>
+
+      <g transform="translate(660,150)">
+        <rect width="300" height="76" rx="6" fill="#121214" stroke="#2B2B2E"/>
+        <text x="20" y="32" font-size="14" fill="#F5F3EF">Security is not an option,</text>
+        <text x="20" y="56" font-size="14" font-weight="700" fill="#C1121F">it's a mindset.</text>
+      </g>
     </g>
   </g>
 
